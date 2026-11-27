@@ -1,57 +1,46 @@
-# 🍔 TuComboBurger - Business Intelligence
+# TuComboBurger - Business Intelligence y Big Data
 
-Proyecto de Business Intelligence desarrollado para Tu ComboBurger con SQL Server, ETL y Power BI.
+Este proyecto desarrolla y evalúa dos soluciones complementarias para el análisis de la información generada por Tu ComboBurger.
 
-## Objetivo
+## Business Intelligence (BI)
 
-Implementar una solución de Business Intelligence para analizar ventas, controlar inventario y monitorear pérdidas de productos por vencimiento, deterioro o baja demanda.
+Implementación de un proceso ETL en Microsoft SQL Server 2022, construcción de un Data Warehouse basado en un modelo dimensional compuesto por seis dimensiones (Dim_Cliente, Dim_Producto, Dim_Empleado, Dim_Tiempo, Dim_MetodoPago y Dim_ControlProducto) y dos tablas de hechos (FACT_VENTAS y FACT_PerdidasProducto). La solución incluye dashboards interactivos desarrollados en Power BI.
+
+## Big Data
+
+Implementación de procesos de ingestión, transformación, análisis exploratorio de datos (EDA), agregaciones y procesamiento distribuido mediante Apache Spark y Azure Databricks para el análisis de grandes volúmenes de información.
+
+## Alcance
+
+El proyecto permite analizar ventas, productos, clientes, métodos de pago, stock disponible, fechas de vencimiento y pérdidas ocasionadas por vencimiento, deterioro o baja demanda.
+
+No forma parte del alcance la implementación de un sistema de punto de venta, la gestión completa de proveedores ni la administración integral de inventarios.
+
+## Integrantes
+
+- Cristhofher Andre Jesus Espinoza Benites
+- Manuel Antony Gomez Machaca
+- Isaias Josue Huertas Espinoza
+- Cristina Onofre Chavez
+- Luis Fernando Figueroa Cabanillas
 
 ## Tecnologías
 
-- SQL Server 2022
-- T-SQL
-- Power BI
-- Apache Spark
-- Azure Databricks
+| Componente | Tecnología | Propósito |
+|------------|------------|------------|
+| Base de datos y ETL | SQL Server 2022 / SSMS | Extracción, transformación y carga de datos |
+| Business Intelligence | Power BI Desktop | Dashboards e indicadores |
+| Big Data | Apache Spark / Azure Databricks / PySpark | Procesamiento y análisis de datos |
+| Desarrollo | T-SQL y Python | Automatización y análisis |
 
-## Estructura del proyecto
+## Estructura del repositorio
 
-01_Estructura.sql  
-Creación de tablas, dimensiones y hechos.
+TuComboBurger-BI-BigData/
 
-02_ETL.sql  
-Proceso de extracción y transformación de datos.
-
-03_Carga_DataWarehouse.sql  
-Carga de datos al Data Warehouse.
-
-Datos_ETL_Tu_Combo_Burges_2025_Limpio_V3.csv  
-Archivo fuente utilizado para las pruebas.
-
-## Modelo dimensional
-
-Dimensiones:
-
-- Dim_Cliente
-- Dim_Producto
-- Dim_Empleado
-- Dim_Tiempo
-- Dim_MetodoPago
-- Dim_ControlProducto
-
-Tablas de hechos:
-
-- FACT_VENTAS
-- FACT_PerdidasProducto
-
-## Flujo de datos
-
-CSV
-↓
-StagingVentas
-↓
-VentasTransformadas
-↓
-Data Warehouse
-↓
-Power BI
+├── 01_Estructura.sql  
+├── 02_ETL.sql  
+├── 03_Carga_DataWarehouse.sql  
+├── Datos_ETL_Tu_Combo_Burges_2025_Limpio_V3.csv  
+├── Dashboard_TuComboBurger.pbix  
+├── Capturas/  
+└── README.md
