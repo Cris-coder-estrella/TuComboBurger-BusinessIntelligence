@@ -1,46 +1,57 @@
-# TuComboBurger-BusinessIntelligence
-Proyecto de Business Intelligence desarrollado para Tu ComboBurger, orientado al análisis de ventas, control de inventario y gestión de pérdidas mediante SQL Server 2022, procesos ETL y dashboards interactivos en Power BI.
+# 🍔 TuComboBurger - Business Intelligence
 
-Descripción del proyecto
+Proyecto de Business Intelligence desarrollado para Tu ComboBurger con SQL Server, ETL y Power BI.
 
-Tu ComboBurger es un negocio de comida rápida que genera diariamente información relacionada con ventas, clientes, productos y métodos de pago. Como parte de la gestión operativa, también requiere supervisar el stock disponible, las fechas de vencimiento y las pérdidas ocasionadas por vencimiento, deterioro o baja demanda.
+## Objetivo
 
-Para atender esta necesidad, se desarrolló una solución de Business Intelligence capaz de integrar, transformar y analizar los datos del negocio mediante un Data Warehouse implementado en SQL Server y visualizaciones desarrolladas en Power BI.
+Implementar una solución de Business Intelligence para analizar ventas, controlar inventario y monitorear pérdidas de productos por vencimiento, deterioro o baja demanda.
 
-Objetivos
+## Tecnologías
 
-• Analizar el comportamiento de las ventas. • Identificar los productos más vendidos. • Controlar el stock disponible. • Monitorear productos próximos a vencer. • Registrar pérdidas por vencimiento, deterioro o baja demanda. • Apoyar la toma de decisiones mediante dashboards interactivos.
+- SQL Server 2022
+- T-SQL
+- Power BI
+- Apache Spark
+- Azure Databricks
 
-Tecnologías utilizadas
+## Estructura del proyecto
 
-• SQL Server 2022 • T-SQL • ETL (Extract, Transform, Load) • Data Warehouse • Power BI • Apache Spark • Databricks
+01_Estructura.sql  
+Creación de tablas, dimensiones y hechos.
 
-Arquitectura de la solución
+02_ETL.sql  
+Proceso de extracción y transformación de datos.
 
-CSV ↓ StagingVentas ↓ VentasTransformadas ↓ Data Warehouse ↓ Power BI
+03_Carga_DataWarehouse.sql  
+Carga de datos al Data Warehouse.
 
-Modelo dimensional
+Datos_ETL_Tu_Combo_Burges_2025_Limpio_V3.csv  
+Archivo fuente utilizado para las pruebas.
 
-Dimensiones: • Dim_Cliente • Dim_Producto • Dim_Empleado • Dim_Tiempo • Dim_MetodoPago • Dim_ControlProducto
+## Modelo dimensional
 
-Tablas de hechos: • FACT_VENTAS • FACT_PerdidasProducto
+Dimensiones:
 
-Estructura del proyecto
+- Dim_Cliente
+- Dim_Producto
+- Dim_Empleado
+- Dim_Tiempo
+- Dim_MetodoPago
+- Dim_ControlProducto
 
-Proyecto_BI_TuComboBurger
+Tablas de hechos:
 
-├── 01_Estructura.sql
- ├── 02_ETL.sql
- ├── 03_Carga_DataWarehouse.sql
- ├── Datos_ETL_Tu_Combo_Burges_2025_Limpio_V3.csv
- └── Dashboard_PowerBI.pbix
+- FACT_VENTAS
+- FACT_PerdidasProducto
 
-Indicadores analizados
+## Flujo de datos
 
-• Ventas por producto. • Ventas por categoría. • Ventas por método de pago. • Ventas por período. • Productos más vendidos. • Stock disponible por producto. • Productos próximos a vencer. • Pérdidas por vencimiento. • Pérdidas por deterioro. • Pérdidas por baja demanda.
-
-Autor
-
-Cristhofher Andre Jesus Espinoza Benites
-
-Proyecto desarrollado para el curso de Inteligencia de Negocios y Big Data de la Universidad Privada del Norte.
+CSV
+↓
+StagingVentas
+↓
+VentasTransformadas
+↓
+Data Warehouse
+↓
+Power BI
