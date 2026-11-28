@@ -33,14 +33,3 @@ No forma parte del alcance la implementación de un sistema de punto de venta, l
 | Big Data | Apache Spark / Azure Databricks / PySpark | Procesamiento y análisis de datos |
 | Desarrollo | T-SQL y Python | Automatización y análisis |
 
-## Estructura del repositorio
-
-TuComboBurger-BI-BigData/
-
-├── 01_Estructura.sql  
-├── 02_ETL.sql  
-├── 03_Carga_DataWarehouse.sql  
-├── Datos_ETL_Tu_Combo_Burges_2025_Limpio_V3.csv  
-├── Dashboard_TuComboBurger.pbix  
-├── Capturas/  
-└── README.md
