@@ -1,0 +1,13 @@
+USE BD_COMBO;
+GO
+
+SELECT
+    anioArchivo AS Anio,
+    COUNT(*) AS TotalRegistros,
+    COUNT(DISTINCT id_venta) AS VentasUnicas,
+    MIN(fecha) AS FechaInicial,
+    MAX(fecha) AS FechaFinal
+FROM dbo.VentasTransformadas
+GROUP BY anioArchivo
+ORDER BY anioArchivo;
+GO
